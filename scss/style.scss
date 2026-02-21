@@ -1,0 +1,39 @@
+/**
+Fuentes:
+font-family: "Poppins", sans-serif;
+font-family: "Roboto", sans-serif;
+
+Paleta de colores:
+#762B90
+#00B19F
+#FFFFFF
+#4A4A4A
+**/
+
+/*primero se llaman las utilidades (utilities), primero a las variables, despues a los mapas y despues a los mixins*/
+
+@import "./utilities/variables";
+@import "./utilities/maps";
+@import "./utilities/mixins";
+
+
+/*luego se declaran las bases*/
+@import "./base/reset";
+
+/*luego se declaran los layauts*/
+@import "./layout/header";
+@import "./layout/hero";
+@import "./layout/intro";
+@import "./layout/servicios1";
+@import "./layout/servicios2";
+@import "./layout/os";
+@import "./layout/contacto";
+@import "./layout/form";
+@import "./layout/footer";
+
+/*luego se declaran los componentes*/
+@import "./componentes/wp";
+
+/*los medias siempre se llaman al ultimo*/
+@import "./layout/media/768";
+@import "./layout/media/425";

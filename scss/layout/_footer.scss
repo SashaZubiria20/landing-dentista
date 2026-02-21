@@ -1,0 +1,53 @@
+.footer{
+    display: grid;
+    width: 100%;
+    background-color: $color-principal;
+    padding: 2rem 0;
+
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-areas:
+        "sec1 . sec2 sec2 sec3 sec3";
+
+    justify-items: center;
+    align-items: center;
+
+    article{
+        img{
+            width: 12.5rem;
+            height: auto;
+        }
+    }
+
+    .sec1{
+        grid-area: sec1;
+    }
+
+    .sec2{
+        grid-area: sec2;
+    }
+
+    .sec3{
+        grid-area: sec3;
+
+    p{
+        color: $color-3;
+        }
+    }
+
+    .menu_fo{
+        display: flex;
+        flex-direction: column;
+        list-style: none;
+
+    li{
+        a{
+            text-decoration: none;
+            color: $color-3;
+
+        &:hover{
+            text-decoration: underline;
+        }
+    }
+    }
+    }
+}

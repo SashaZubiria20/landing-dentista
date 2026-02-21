@@ -1,0 +1,45 @@
+.servicios2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+.card_ser2{
+    width: 75%;
+    margin: 20px 0;
+    background-color: #F7F8FA;
+    display: flex;
+    justify-content: space-evenly;
+
+    div{
+        width: 45%;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    h2{
+        color: $color-principal;
+    }
+
+    p{
+        color: $color-4;
+    }
+
+    a{
+        text-decoration: none;
+        padding: 1rem;
+        font-size: .8rem;
+        font-weight: 600;
+        border-radius: 2rem;
+        background-color: $color-secundario;
+        color: $color-3;
+
+        &:hover {
+            opacity: .9;
+        }
+    }
+    }
+}

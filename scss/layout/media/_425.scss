@@ -1,0 +1,156 @@
+@media screen and (max-width: 425px){
+    header{
+        width: 100%;
+        flex-direction: column;
+        height: auto;
+    }
+    .navbar{
+        flex-direction: column;
+        align-items: center;
+    }
+    .logo_nav{
+        width: 200px;
+    }
+
+    .navbar li{
+        margin-bottom: .5rem;
+    }
+
+    .navbar li a{
+        font-size: 1rem;
+    }
+    .buton_nav{
+        font-size: 1rem;
+    }
+    .hero{
+        background-position: center;
+        padding: 0rem 2rem;
+        text-align: center;
+        align-items: center;
+    }
+    .hero h1{
+        font-size: 2rem;
+        margin: 0;
+    }
+    .hero p{
+        font-size: 1rem;
+        margin: 0;
+    }
+    .hero a{
+        margin: 0;
+        margin-top: 2rem;
+        font-size: 1rem;
+    }
+
+    .intro{
+        flex-direction: column;
+        padding: 0;
+        margin: 3rem 0rem 0rem 0rem;
+        justify-content: center;
+    }
+
+    .intro .intro_sec1{
+        flex-direction: column;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        width: 300px;
+        margin-bottom: 2rem;
+    }
+
+    .intro .intro_sec1 h2{
+        font-size: 1.30rem;
+    }
+    .intro .intro_sec1 p{
+        font-size: 1rem;
+    }
+
+    .intro .intro_sec2{
+        margin: 0;
+        padding: 0;
+        width: 300px;
+        margin-top: 30px;
+
+    }
+
+    .servicios1 .ser1_sec1{
+        text-align: center;
+    }
+
+    .servicios1 .ser1_sec2{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .servicios1 .ser1_sec3{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .servicios2{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .servicios2 img{
+    max-width: 250px;
+    }
+
+    .servicios2 div{
+        width: auto;
+    }
+
+    .servicios2 .card_ser2{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .sec_os{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 3rem;
+        width: 100%;
+    }
+
+    .sec_os .titulo_os{
+        text-align: center;
+    }
+
+    .sec_os div img{
+        width: 200px;
+    }
+
+    .sec_os div{
+        justify-items: center;
+    }
+
+    .sec_os .boton_os{
+        margin-top: 5rem;
+    }
+
+    .contacto{
+        display: flex;
+        flex-direction: column;
+        height: 1200px;
+        padding: 0rem 2rem;
+        margin: 0;
+        margin-bottom: 4rem;
+    }
+    .contacto_sec2 iframe{
+        width: 300px;
+    }
+    .footer{
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        justify-content: center;
+        text-align: center;
+    }
+}

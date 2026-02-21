@@ -1,0 +1,47 @@
+.sec_os{
+    display: grid;
+    width: 100%;
+    margin: 5rem 0;
+
+    grid-template-columns: 15% repeat(4, 1fr) 15%;
+    grid-template-rows: 100px 200px 200px 100px;
+    grid-template-areas:
+        ". . t t . ."
+        ". img1 img2 img3 img4 ."
+        ". img5 img6 img7 img8 ."
+        ". . b b . .";
+
+    justify-items: center;
+    align-items: center;
+
+    .titulo_os{
+        grid-area: t;
+        color: $color-principal;
+        font-size: 1.5rem;
+    }
+
+    @for $i from 1 through 8{
+        .img#{$i} {
+            grid-area: img#{$i};
+            width: 100%;
+        }
+    }
+
+    .boton_os{
+        grid-area: b;
+
+    a{
+        text-decoration: none;
+        padding: 1rem;
+        font-size: .8rem;
+        font-weight: 600;
+        border-radius: 2rem;
+        background-color: $color-secundario;
+        color: $color-3;
+
+        &:hover {
+            opacity: .9;
+        }
+    }
+    }
+}
